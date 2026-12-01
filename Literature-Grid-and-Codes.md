@@ -4,7 +4,7 @@ Both are on the research desk (**Research desk** in the Research tab), each with
 
 ## The literature grid
 
-![The literature grid: sources down the side, questions and themes across the top, a summary in each cell](images/lit-grid.png)
+![The literature grid: sources down the side, questions and themes across the top, a summary in each cell](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/lit-grid.png)
 
 Each row is a source; each column, something you’re reading for. A new grid starts with five columns:
 
@@ -74,7 +74,7 @@ Each code has a name, a color and a **definition**: what the code means, when to
 
 ### On the research desk
 
-![Codes on the research desk: how often each code turns up by document and source, and codes that turn up together](images/codes.png)
+![Codes on the research desk: how often each code turns up by document and source, and codes that turn up together](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/codes.png)
 
 **Overview** shows:
 

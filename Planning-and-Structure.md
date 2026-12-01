@@ -6,7 +6,7 @@ The first three are views of the plan: choose them from **View** at the top of t
 
 Every chapter in binder order, side by side, each with a card for every section in it. A section begins at a top-level heading (Heading 1 or 2) and runs to the next one; anything before the first heading is the chapter’s **Opening**, which stays first.
 
-![The manuscript map: each chapter a column of section cards with their words, citations, flags and claims](images/manuscript-map.png)
+![The manuscript map: each chapter a column of section cards with their words, citations, flags and claims](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/manuscript-map.png)
 
 Each card shows the section’s heading, its first lines, the subheadings inside it, and counts you can turn on or off at the top: **words**, **citations**, open **flags** (TK, cite?, check) and marked **claims**. A section with an open flag stands out.
 

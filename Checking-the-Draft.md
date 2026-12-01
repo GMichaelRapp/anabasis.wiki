@@ -2,7 +2,7 @@ Anabasis reads over your shoulder. Most of its checks live in the **Outline** ta
 
 This page goes through them roughly in the order you’d use them, from loose ends in a first draft to the last pass before you send it out.
 
-![The Outline tab with its checks: flags to resolve, quotes, acronyms, corroboration and house style](images/outline-checks.png)
+![The Outline tab with its checks: flags to resolve, quotes, acronyms, corroboration and house style](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/outline-checks.png)
 
 ## Flags: what’s still to do
 
@@ -22,7 +22,7 @@ While drafting, leave a flag wherever something’s missing rather than stopping
 
 **Outline → Close to your notes** finds sentences in the draft that repeat a note’s wording without quotation marks: seven or more words in a row from a quote note, or nine from a paraphrase or summary note. It’s the most common way copied wording ends up reading as your own, often by accident, from notes taken quickly months ago.
 
-![Close to your notes: a sentence that repeats a quotation’s wording, with Add quotation marks and Compare](images/close-to-notes.png)
+![Close to your notes: a sentence that repeats a quotation’s wording, with Add quotation marks and Compare](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/close-to-notes.png)
 
 - **Add quotation marks** puts the passage in quotation marks and, if the paragraph doesn’t already cite the note’s source, adds the citation with the note’s page.
 - **Compare** shows your sentence and the note side by side, with the shared words marked, so you can rewrite the sentence in your own words instead.
@@ -42,7 +42,7 @@ Press **F7**, or choose **Proofread** in the toolbar’s **⋯** menu or the com
 - **Capitals after a full stop**, without tripping on *e.g.*, *i.e.* or *et al.*, and a lowercase *i* on its own.
 - **Brackets and quotation marks left open.**
 
-![Proofread listing a misspelling, a mixed-up word and a doubled word, each with its fix](images/proofread.png)
+![Proofread listing a misspelling, a mixed-up word and a doubled word, each with its fix](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/proofread.png)
 
 Each finding shows the sentence it’s in, with the fix. **Fix** mends one; **Fix all spellings** mends every misspelling at once (mixed-up words are left for you to check one by one, since context matters); **Ignore** keeps a word out of Proofread for the whole project, which is handy for names and technical terms. **Check again** reruns it. Fixes keep the text’s formatting, so a misspelled word in italics stays in italics.
 

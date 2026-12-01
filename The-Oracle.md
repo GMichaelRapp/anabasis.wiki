@@ -8,7 +8,7 @@ The Oracle is built in the manner of **ELIZA**, the program Joseph Weizenbaum wr
 - **The Oracle** tab in the panel beside the writing (**Ctrl+\\**).
 - **Mark → Consult the Oracle…** (or **O** after **Ctrl+Alt+G**) with a passage selected, to have it read the passage back to you with questions.
 
-![The Oracle beside a draft, answering with a question and pointing to a related note](images/oracle.png)
+![The Oracle beside a draft, answering with a question and pointing to a related note](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/oracle.png)
 
 Type and press **Enter**. The buttons above the box (**Check in**, **What’s open?**, **What’s due?**, **Argue the other side** and **Help**) say the common things for you. **New** starts a fresh conversation. **Save to journal** keeps the conversation (see below).
 

@@ -10,7 +10,7 @@ Open **Settings → Themes…** (or press ⌘/Ctrl+K and type “themes”). The
 - **High contrast**: black on white, with the strongest focus ring.
 - **Your own**: choose the background, the page, the text and the accent (links and buttons), starting from light or dark.
 
-![The Themes window: five themes, the custom theme’s colors and its contrast checks](images/your-desk-themes.png)
+![The Themes window: five themes, the custom theme’s colors and its contrast checks](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/your-desk-themes.png)
 
 Anabasis checks your own colors the way it will use them: text on the page, quieter text on panels, links, button labels. If a color would be hard to read, Anabasis shows it darkened or lightened until it reads clearly, and says so. **Use the adjusted colors** keeps the adjusted versions.
 
@@ -55,7 +55,7 @@ In exports, Markdown gets a fenced block (with enough backticks that the code ca
 
 **Insert → Sketch** opens [Excalidraw](https://excalidraw.com), the hand-drawn whiteboard, for a diagram, a map of how things connect, or a quick figure. **Save to document** puts it in the document as a figure with a caption, and keeps the drawing in the project. Click the figure, then **Edit sketch**, to draw more.
 
-![Excalidraw open over a chapter: a box labeled Supply column with an arrow to an oval labeled The army](images/your-desk-sketch.png)
+![Excalidraw open over a chapter: a box labeled Supply column with an arrow to an oval labeled The army](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/your-desk-sketch.png)
 
 The figure is a picture, so Word, PDF, the web page and every other export carry it. Excalidraw runs entirely on your computer, in a sealed frame:
 

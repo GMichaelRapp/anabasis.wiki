@@ -15,7 +15,7 @@ The kinds:
 - **Slope**: labels and two columns of values, for who rose and who fell between two dates. Rises and falls are drawn in two colors, the labels at each end are kept apart even when values tie, and the check under the chart says how many of each.
 - **Shaded map**: place names and a value. Countries (the world or a region), US states by name or postal code, and the regions of about 25 countries. Names that don’t match are listed so you can fix them. When values cross zero, the colors run from red through gray to blue.
 
-![A slope chart: seven countries’ values in 2014 and 2024, rises in blue and one fall in orange](images/chart-slope.png)
+![A slope chart: seven countries’ values in 2014 and 2024, rises in blue and one fall in orange](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/chart-slope.png)
 
 ## Maps
 
@@ -32,7 +32,7 @@ Below the map: country names, a grid of latitude and longitude, provinces and ri
 
 Borders come from Natural Earth, with Crimea shown as part of Ukraine; other disputed lines follow Natural Earth’s de facto view.
 
-![A map of the Black Sea with free text for the sea and a region, a note, a dragged marker label with its leader line, and a north arrow](images/map-text.png)
+![A map of the Black Sea with free text for the sea and a region, a note, a dragged marker label with its leader line, and a north arrow](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/map-text.png)
 
 ## Timelines
 
@@ -46,7 +46,7 @@ In the timeline figure:
 - Give events a **group** (a front, a person, a theme) and each group gets its own color and a key. Events with no group are gray when others have one.
 - Add **eras**: shaded spans behind the events with their names at the top, for a war, a reign or a term in office. Names that would run into each other drop to a second row.
 
-![A timeline from 431 to 399 BCE with the Peloponnesian War and the Anabasis as eras, and events in three colored groups](images/timeline-eras.png)
+![A timeline from 431 to 399 BCE with the Peloponnesian War and the Anabasis as eras, and events in three colored groups](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/timeline-eras.png)
 
 ## Relationship maps
 
@@ -67,7 +67,7 @@ Under **From this project** in the Data list are datasets Anabasis builds from y
 
 They can’t be edited (they’d only be rebuilt), but any dashboard tile or chart can use them, and **Insert as table** puts one in the document. **Dashboard of this project** lays out a ready-made dashboard from them, which you can change like any other.
 
-![A dashboard of a project: words so far, words in the last 90 days, sources and notes, with words by chapter and words written each day](images/dashboard-project.png)
+![A dashboard of a project: words so far, words in the last 90 days, sources and notes, with words by chapter and words written each day](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/dashboard-project.png)
 
 ### Dashboards
 

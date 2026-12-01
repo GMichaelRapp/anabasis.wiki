@@ -1,6 +1,6 @@
 The **Export** menu turns a document into whatever comes next: a Word file for an editor, a PDF to print, an e-book, a Substack post, or Markdown, Pandoc and LaTeX for other tools. Citations, footnotes, figures, tables, equations and cross-references carry through to every format. This page covers each export, the settings that shape them, and the abstract and keywords.
 
-![The Export menu, grouped by what you’re doing](images/export-menu.png)
+![The Export menu, grouped by what you’re doing](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/export-menu.png)
 
 The menu is grouped by what you’re doing:
 
@@ -167,7 +167,7 @@ A `main.tex` with BibLaTeX `\autocite` commands, `\ref` and `\label` for cross-r
 
 **Abstract and keywords…** (Export menu, under *The project file*, or the button at the top of **Page setup**) builds an abstract a part at a time, then lets you read it as a whole. It’s kept with the document and, while **Include** is on, goes under the title in every export.
 
-![The abstract form: the parts for an essay or chapter, the word count against the limit, and suggested keywords](images/abstract.png)
+![The abstract form: the parts for an essay or chapter, the word count against the limit, and suggested keywords](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/abstract.png)
 
 ### Building the abstract
 

@@ -9,7 +9,7 @@ Socrates isn’t AI. It’s a deck of 475 question stems, written for researcher
 - **Questions to start from** (the owl) at the foot of the new-question window.
 - **Examine a claim** from the Oracle: say `examine:` followed by the claim. See [The Oracle](The-Oracle).
 
-![Socrates dealing three questions about a selected claim](images/socrates.png)
+![Socrates dealing three questions about a selected claim](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/socrates.png)
 
 ## The deck
 
@@ -93,7 +93,7 @@ It’s a pattern, not a verdict. “Hunger led to the mutiny” may be exactly r
 
 **Examine a claim** walks you through the Socratic method in five short steps. It’s for a claim you’re about to build on, and want to be sure of first.
 
-![Examine a claim: Socrates asking what the claim’s key phrase means](images/examine.png)
+![Examine a claim: Socrates asking what the claim’s key phrase means](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/examine.png)
 
 Start it from **Examine a claim** at the foot of the Socrates window. If you’ve selected a claim (or typed one into **About**), it begins with that; otherwise Socrates asks for one. If you’ve already marked the claim in the draft, Socrates says so at the start, with its status (supported, contested, needs a source) and whether anything cites it.
 

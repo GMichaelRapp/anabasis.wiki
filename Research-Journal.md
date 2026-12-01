@@ -2,7 +2,7 @@ The research journal is where you keep the story of the research itself: what yo
 
 Open it with **Journal** on the research desk, or **＋ Today’s entry** in the Research tab.
 
-![The research journal: the research-process prompts above the log, with entries tagged by stage](images/journal.png)
+![The research journal: the research-process prompts above the log, with entries tagged by stage](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/journal.png)
 
 The journal has four parts: the **research design**, **hypotheses**, the **log** and the **search log**. Beside them is the **research guide**, with stage guides, checklists, method guides and a glossary.
 
@@ -92,7 +92,7 @@ The stages aren’t a rule: skip some, go back to others, write about a stage mo
 
 **Research guide**, the last section of the journal, is for anyone finding their way through a project for the first time, and for anyone who’d rather not skip a step. It has four parts.
 
-![The research guide: each stage of a research project, with what to do, an example, what to watch for and when it’s done](images/research-guide.png)
+![The research guide: each stage of a research project, with what to do, an example, what to watch for and when it’s done](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/research-guide.png)
 
 - **Stages.** For each of the twelve research-process stages: what to do, a short example, what to watch for, and how to tell when it’s done. **Write about this** starts a log entry with the stage’s prompt. **How each stage works**, above the log, opens it.
 - **Checklists.** Lists to work through at the right moment: *verifying sources*, *quotes, numbers and names*, *ethics, consent and safety*, *data, files and backups*, *before you submit*, and *open-source verification*. Ticks are saved with the project, and the journal shows how many items are left on the lists you’ve started.

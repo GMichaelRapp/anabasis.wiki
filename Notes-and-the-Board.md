@@ -16,7 +16,7 @@ Open the **Notes** tab and choose **+ New**. There are quicker ways too:
 
 ### The scratch pad
 
-![The scratch pad open over a draft, with three jottings and the Make a note, Split into notes and To the journal buttons](images/scratch-pad.png)
+![The scratch pad open over a draft, with three jottings and the Make a note, Split into notes and To the journal buttons](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/scratch-pad.png)
 
 Not everything is a note yet. The **scratch pad** is for the thought you don’t want to lose while you’re in the middle of something else: a lead, a name to look up, a line to chase. Open it with **Ctrl+Alt+N** (**⌘⌥N** on a Mac) or **Notes → Scratch pad**. It’s kept with the project, so it’s there next time, on any device you open the project on.
 
@@ -41,7 +41,7 @@ The pad floats over the writing. Drag it by its title to move it out of the way 
 
 To make your own, lay out a note the way you like it and choose **Save as template** at the foot of the note. Your templates are kept in this browser and offered in every project, under Templates…; **✕** removes one.
 
-![A quotation note with its source, locator and tags](images/note.png)
+![A quotation note with its source, locator and tags](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/note.png)
 
 ### What a note holds
 
@@ -107,7 +107,7 @@ A quotation inserted from a quote note stays linked to the note. If the wording 
 
 **▦ Board** in the Notes tab lays your notes out as cards, for the stage when you’re working out what goes where.
 
-![The board, with notes as cards in named piles](images/board.png)
+![The board, with notes as cards in named piles](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/board.png)
 
 ### Ways to group the cards
 

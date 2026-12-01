@@ -54,7 +54,7 @@ After the first visit, Anabasis opens to **Project home**.
 
 ## Project home
 
-![Project home: where to pick up, the next step, progress against the target and loose ends](images/project-home.png)
+![Project home: where to pick up, the next step, progress against the target and loose ends](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/project-home.png)
 
 Project home is the launch pad for the project that’s open. Click the Anabasis logo at the top left to come back to it at any time. It shows:
 
@@ -76,7 +76,7 @@ The **Submissions** card on Project home (or *Submissions* in the command search
 
 ### The calendar
 
-![The calendar on Project home: days shaded by words written, marks for visits, deadlines and journal entries, and the chosen day’s details below](images/calendar.png)
+![The calendar on Project home: days shaded by words written, marks for visits, deadlines and journal entries, and the chosen day’s details below](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/calendar.png)
 
 The calendar shows the month at a glance:
 
@@ -92,7 +92,7 @@ The calendar shows the month at a glance:
 
 Choose **New** in the top bar (or **New project…** on Project home).
 
-![The New project window, with a title, a kind of writing and a citation style](images/new-project.png)
+![The New project window, with a title, a kind of writing and a citation style](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/new-project.png)
 
 1. Give it a **working title**. You can change it later.
 2. Choose **what you’re writing**. Each kind sets up a starting plan, a citation style, a word target and a deadline, and turns on the checks that suit it:
@@ -119,7 +119,7 @@ The same window offers **Or open a finished example to learn from**: a complete 
 
 ## Finding your way around
 
-![The main screen: the top bar, the sidebar with its tabs, the toolbar and the page](images/main-screen.png)
+![The main screen: the top bar, the sidebar with its tabs, the toolbar and the page](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/main-screen.png)
 
 **The top bar** holds the project: ☰ (show or hide the sidebar), the logo (Project home), Search, New, Open, Save, Export, Settings and Help.
 

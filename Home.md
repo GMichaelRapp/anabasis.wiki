@@ -2,7 +2,7 @@ Anabasis is a word processor for research writing that runs as a single web page
 
 **New in 3.0:** one `.anabasis` file per project, [copies that merge](Projects-and-Saving#working-on-more-than-one-device) (from another device, a co-author, or a synced folder), backups by themselves, a stronger lock with a recovery key and passkeys, [the manuscript map](Planning-and-Structure), and long books that open in seconds. Coming from 2.12? See [Getting started](Getting-Started#coming-from-anabasis-212).
 
-![A thesis chapter open in Anabasis, with the sidebar, the page, footnotes and the research tab](images/home-editor.png)
+![A thesis chapter open in Anabasis, with the sidebar, the page, footnotes and the research tab](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/home-editor.png)
 
 ## Start here
 

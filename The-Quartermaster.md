@@ -2,7 +2,7 @@ The Quartermaster keeps an honest account of how a document is written. A quarte
 
 It shows a process. It can’t prove who wrote something, and every report says so.
 
-![The Quartermaster report: the account, a chart of words over time, and the text marked by where it came from](images/quartermaster-report.png)
+![The Quartermaster report: the account, a chart of words over time, and the text marked by where it came from](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/quartermaster-report.png)
 
 ## Turning it on
 
@@ -36,7 +36,7 @@ In the Quartermaster window, choose **Save report…**. You get one web page tha
 
 Before saving, you choose whether the replay goes in (it shows everything the document said along the way, including passages you later cut), whether your name goes in, and whether the titles of notes you used go in.
 
-![The replay: a scrubber over the snapshots, with the paragraphs that changed shaded](images/quartermaster-replay.png)
+![The replay: a scrubber over the snapshots, with the paragraphs that changed shaded](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/quartermaster-replay.png)
 
 ## Is it intact?
 

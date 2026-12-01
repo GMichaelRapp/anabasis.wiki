@@ -1,6 +1,6 @@
 Most archive work today means photographing documents in the reading room and reading them properly later. **Archive photos** is the place for those pictures: filed by box and folder, transcribed beside the image, and turned into notes that cite where each document came from.
 
-![Archive photos: the photos filed by box and folder, the image, and its transcription beside it](images/archive-photos.png)
+![Archive photos: the photos filed by box and folder, the image, and its transcription beside it](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/archive-photos.png)
 
 ## Opening it
 

@@ -9,7 +9,7 @@ Anabasis formats citations with citeproc-js, the same engine Zotero and Mendeley
 5. Check the **preview**, which shows exactly how the citation will print in the document’s style.
 6. Choose **Insert**.
 
-![The Insert citation window with a source, a page locator, note text and a preview](images/cite-dialog.png)
+![The Insert citation window with a source, a page locator, note text and a preview](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/cite-dialog.png)
 
 If the source isn’t in the project yet, add it in the **Sources** tab first (see [Sources](Sources)). The citation window lists only sources already in the project.
 
@@ -55,7 +55,7 @@ Notes and the bibliography appear under the text and rebuild as you write:
 - **The bibliography** lists every source cited in the document, sorted and formatted by the style. Its heading follows the style too: Bibliography, References or Works Cited.
 - **The OSINT Style Guide** has no bibliography, as the guide specifies.
 
-![Notes and a bibliography built under the text in Chicago notes and bibliography style, with short forms after the first citation](images/notes-bibliography.png)
+![Notes and a bibliography built under the text in Chicago notes and bibliography style, with short forms after the first citation](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/notes-bibliography.png)
 
 In PDF and Word exports the notes become real footnotes at the foot of each page. In e-books they’re tappable. In a compiled manuscript, notes number continuously across chapters and short forms carry from one chapter to the next.
 

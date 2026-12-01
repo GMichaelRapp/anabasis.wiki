@@ -15,7 +15,7 @@ Opened with nothing in it, the reader lists what you were reading, so you can pi
 
 Drag the reader’s left edge to make it wider or narrower.
 
-![The PDF reader beside a draft, with a passage selected and the Quote note button](images/pdf-reader.png)
+![The PDF reader beside a draft, with a passage selected and the Quote note button](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/pdf-reader.png)
 
 ### Getting around
 
@@ -39,7 +39,7 @@ A quotation needs a place. Many ePubs made from printed books mark where each pr
 
 When a book doesn’t mark its pages, a quote gets its **chapter and paragraph** instead: *ch. 3, para. 12*. A section with no number, such as an introduction, is cited by its title: *sec. Introduction, para. 4*. That’s what Chicago and MLA ask for with an ebook that has no fixed pages. You can change the place in the note.
 
-![An ePub in the reader, with the contents beside it and the printed page in the margin](images/epub-reader.png)
+![An ePub in the reader, with the contents beside it and the printed page in the margin](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/epub-reader.png)
 
 A new source from an ePub uses the book’s own title, author, publisher, date, language and ISBN, and if a source with the same ISBN or title is already in the project, the book is linked to it.
 
@@ -98,7 +98,7 @@ The note is linked to the PDF’s source, so it carries its citation into the dr
 
 A quote or paraphrase note made from the reader leaves a **highlight** where the passage is on the page: yellow for quotes, blue for paraphrases and summaries. A small marker in the right margin opens the note (in Take notes, it finds the note in the list beside the pad).
 
-![A highlighted passage in the PDF reader, with its marker in the margin](images/pdf-highlight.png)
+![A highlighted passage in the PDF reader, with its marker in the margin](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/pdf-highlight.png)
 
 The highlights are kept with the notes, in the project file, so they come back whenever you open the PDF again, on this computer or another. Delete the note and its highlight goes with it.
 
@@ -126,7 +126,7 @@ Many PDFs carry built-in page labels (i, ii, iii… then 1, 2, 3…). Anabasis r
 
 **Take notes** in the reader’s top bar is for a sitting of reading. It sets the writing aside: the PDF fills the left of the screen and a note pad opens on the right.
 
-![Take notes: the PDF on the left, the note pad and the notes so far on the right](images/take-notes.png)
+![Take notes: the PDF on the left, the note pad and the notes so far on the right](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/take-notes.png)
 
 ### Writing in the pad
 

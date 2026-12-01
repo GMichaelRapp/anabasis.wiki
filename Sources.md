@@ -1,6 +1,6 @@
 The **Sources** tab is the project’s bibliography. Every source you add is available to cite in any document, and its details are kept in CSL-JSON, the format Zotero, Mendeley and most citation tools understand. This page covers getting sources in, describing them well, and the tools that check them.
 
-![The Sources tab, with the list on the left and a source’s form open](images/sources.png)
+![The Sources tab, with the list on the left and a source’s form open](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/sources.png)
 
 ## Adding a source
 
@@ -99,7 +99,7 @@ The buttons at the foot of a source:
 
 ### Source audit
 
-![The source audit: citations per source, share of the project, and sources missing details](images/source-audit.png)
+![The source audit: citations per source, share of the project, and sources missing details](https://raw.githubusercontent.com/wiki/GMichaelRapp/anabasis/images/source-audit.png)
 
 The source audit shows:
 
